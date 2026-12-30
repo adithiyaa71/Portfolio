@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adithiyaa M — BI & Data Engineer</title>
-  <meta name="description" content="Adithiyaa M, Google Cloud Certified Professional Data Engineer at Saama Technologies, Madurai. Power BI and Tableau reporting on GCP, BigQuery and Dataform, with AI-assisted BI development using MCP." />
+  <title>Adithiyaa M — Data Analyst - Data Engineer</title>
+  <meta name="description" content="Adithiyaa M is a Data Analyst and Data Engineer, and a Google Cloud Certified Professional Data Engineer at Saama Technologies, Madurai. Power BI and Tableau reporting on GCP, BigQuery and Dataform, with AI-assisted BI development using MCP." />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -581,6 +581,28 @@
     .how-card h4 { font-size: 0.98rem; font-weight: 500; color: var(--text); margin-bottom: 0.5rem; line-height: 1.4; }
     .how-card p { font-size: 0.86rem; color: var(--muted); line-height: 1.7; }
 
+    /* ── BUILDS ── */
+    #builds { background: var(--bg); }
+    .builds-header {
+      display: grid;
+      align-items: end;
+      margin-bottom: 2rem;
+    }
+    .builds-header .section-title { margin-bottom: 0; }
+    .build-card {
+      padding: 1.25rem 1.5rem 1.25rem 2rem;
+      border: 1px solid var(--border);
+      border-left: 2px solid var(--accent);
+      border-radius: 4px;
+      background: rgba(255,255,255,0.01);
+    }
+    .build-card .proj { margin-top: 0; padding-top: 0; border-top: 0; }
+    .build-card .proj-need { max-width: 82ch; font-size: 0.88rem; margin-bottom: 0.8rem; }
+    .build-card .project-bullets { max-width: none; gap: 0.5rem; }
+    .build-card .project-bullets li { font-size: 0.84rem; }
+    .build-card .flow-wrap { margin-top: 1.2rem; }
+    .build-card .tag-list { margin-top: 0.8rem; }
+
     /* ── EDUCATION ── */
     #education { background: var(--bg); }
     .edu-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
@@ -773,6 +795,7 @@
       .hero-facts, .hero-cta, .social-links { justify-content: center; }
       .hero-fact .fact-label { margin: 0 auto; }
       .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .builds-header { grid-template-columns: 1fr; gap: 1.25rem; }
       .how-grid { grid-template-columns: minmax(0, 1fr); }
       .edu-cards { grid-template-columns: 1fr; }
       .cert-card { grid-template-columns: minmax(120px, 180px) minmax(0, 1fr); }
@@ -802,6 +825,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Work</a></li>
+    <li><a href="#builds">Builds</a></li>
     <li><a href="#certificates">Achievements</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -813,7 +837,7 @@
   <div class="hero-bg"></div>
   <div class="hero-grid-overlay"></div>
   <div class="hero-left reveal">
-    <div class="hero-tag">BI &amp; Data Engineer</div>
+    <div class="hero-tag">Data Analyst - Data Engineer</div>
     <h1 class="hero-name">ADITHIYAA <span>M</span></h1>
     <p class="hero-cert-line">Google Cloud Certified Professional Data Engineer</p>
     <p class="hero-desc">
@@ -823,7 +847,7 @@
     <div class="hero-facts">
       <div class="hero-fact">
         <div class="fact-num fact-text">Associate Software Engineer</div>
-        <div class="fact-label fact-label-wide">AT SAAMA Technologies</div>
+        <div class="fact-label fact-label-wide">AT SAAMA Technologies, Coimbatore</div>
       </div>
     </div>
 
@@ -864,7 +888,7 @@
         <div class="info-item"><div class="info-key">Current Company</div><div class="info-val">Saama Technologies</div></div>
         <div class="info-item"><div class="info-key">Role</div><div class="info-val">Associate Software Engineer</div></div>
         <div class="info-item"><div class="info-key">Certification</div><div class="info-val">GCP Professional Data Engineer</div></div>
-        <div class="info-item"><div class="info-key">Focus</div><div class="info-val">BI & Data Engineering</div></div>
+        <div class="info-item"><div class="info-key">Focus</div><div class="info-val">Data Analytics & Data Engineering</div></div>
         <div class="info-item"><div class="info-key">Education</div><div class="info-val">B.Tech IT, 2020 – 2024</div></div>
         <div class="info-item"><div class="info-key">Email</div><div class="info-val">adithiyaa71@gmail.com</div></div>
       </div>
@@ -879,27 +903,30 @@
   <p class="skills-note">Reporting is my main work. The rest of the stack is what gets data to the report and keeps it correct.</p>
   <div class="skills-layout">
     <div class="skill-column">
-      <div class="skill-column-label">BI &amp;<br>Analytics</div>
-      <div class="skill-chip reveal">Power BI</div>
-      <div class="skill-chip reveal">DAX &amp; Power Query</div>
-      <div class="skill-chip reveal">Data Modeling</div>
-      <div class="skill-chip reveal">Tableau</div>
-    </div>
-    <div class="skill-column">
       <div class="skill-column-label">Cloud &amp; Data</div>
       <div class="skill-chip reveal">Google Cloud Platform (GCP)</div>
       <div class="skill-chip reveal">BigQuery &amp; Dataform</div>
       <div class="skill-chip reveal">SQL</div>
+      <div class="skill-chip reveal">Dataplex Knowledge Catalog</div>
+      <div class="skill-chip reveal">Cloud Run</div>
+    </div>
+    <div class="skill-column">
+      <div class="skill-column-label">BI &amp;<br>Analytics</div>
+      <div class="skill-chip reveal">Power BI</div>
+      <div class="skill-chip reveal">Tableau</div>
     </div>
     <div class="skill-column">
       <div class="skill-column-label">Quality &amp;<br>Workflow</div>
-      <div class="skill-chip reveal">ETL &amp; Report QA</div>
       <div class="skill-chip reveal">Git</div>
       <div class="skill-chip reveal">Jira</div>
     </div>
+
     <div class="skill-column">
       <div class="skill-column-label">AI &amp; Integration</div>
-      <div class="skill-chip reveal">Model Context Protocol (MCP)</div>
+      <div class="skill-chip reveal">Gemini Enterprise</div>
+      <div class="skill-chip reveal">Vertex AI Reasoning Engine</div>
+      <div class="skill-chip reveal">BigQuery Data Agents</div>
+      <div class="skill-chip reveal">Custom MCP Server</div>
       <div class="skill-chip reveal">GitHub Copilot</div>
     </div>
   </div>
@@ -914,27 +941,73 @@
     <div class="timeline-item">
       <div class="timeline-date">Jan 2025 — Present</div>
       <div class="timeline-company">Saama Technologies</div>
-      <div class="timeline-role">Associate Software Engineer · BI Reporting · India</div>
+      <div class="timeline-role">Associate Software Engineer</div>
       <p class="timeline-summary">
-        My main work is <strong>BI reporting</strong>. I build Power BI and Tableau reports for business users, help the ETL engineer with the data pipelines behind them, and test both the data and the dashboards before they go out.
+        My main work is <strong>BI reporting </strong>. I build Power BI and Tableau reports for business users, help the ETL engineer with the data pipelines behind them, and test both the data and the dashboards before they go out.
       </p>
 
-      <!-- Project 1 -->
+      <div class="how-title">HOW I WORK</div>
+      <div class="how-grid">
+        <div class="how-card reveal">
+          <h4>Reporting and pipelines together</h4>
+          <p>I build the reports and also help on the BigQuery and Dataform work behind them, so I can follow a problem back through the data.</p>
+        </div>
+        <div class="how-card reveal" style="transition-delay:0.05s">
+          <h4>Testing is part of the build</h4>
+          <p>I check data accuracy, performance and fit with business requirements before a dashboard is handed over.</p>
+        </div>
+        <div class="how-card reveal" style="transition-delay:0.1s">
+          <h4>AI where it saves real time</h4>
+          <p>I use GitHub Copilot and MCP-enabled workflows to automate repetitive dashboard development tasks.</p>
+        </div>
+      </div>
+
       <div class="proj">
-        <div class="proj-kicker">Project 01 · BI reporting on GCP</div>
-        <div class="proj-title">GCP Data Platform: BI Reporting & ETL Data Engineering </div>
+        <div class="proj-kicker">Project 02 · Current project · Client: Ascension Healthcare · Jul 2026 - Present</div>
+        <div class="proj-title">Project: Graph Augmented - Chatbot Powered by Context IQ</div>
+        <p class="proj-need"><strong>The idea:</strong> Analysts can ask questions in plain English. Context IQ grounds business terms in a knowledge graph, then LangGraph and Gemini generate validated SQL for BigQuery and return the answer with its query.</p>
+        <ul class="project-bullets">
+          <li><strong>Graph grounding:</strong> Map business terms to warehouse tables and columns so the agent follows a validated path rather than guessing joins.</li>
+          <li><strong>Validated SQL:</strong> Use LangGraph and Gemini to generate SQL, check it against graph context, and run it on BigQuery.</li>
+          <li><strong>Answer with evidence:</strong> Return the result together with the SQL used to answer the question.</li>
+          <li><strong>Agentic by design:</strong> Expose the same context through MCP tools for other agents and applications.</li>
+        </ul>
+        <div class="flow-wrap">
+          <div class="flow-label">How a question is answered</div>
+          <div class="flow">
+            <div class="flow-step"><b>Question</b><small>plain English</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><b>Context IQ</b><small>knowledge graph</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><b>LangGraph + Gemini</b><small>validated SQL</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><b>BigQuery</b><small>answer + query</small></div>
+          </div>
+        </div>
+        <div class="tag-list">
+          <span class="tag">LangGraph</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">Knowledge Graph</span>
+          <span class="tag">BigQuery</span>
+          <span class="tag">MCP</span>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="proj-kicker">Project 01 · Client: Ascension Healthcare · Aug 2025 - June 2026</div>
+        <div class="proj-title">Project: Data Taxonomy</div>
         <p class="proj-need"><strong>The need:</strong> project data had to become reports the business could use, which meant a sound data model, correct measures and clean upstream tables.</p>
         <ul class="project-bullets">
-          <li><strong>Built and maintained interactive Power BI reports</strong> using data modeling, DAX and Power Query to turn project data into business-facing insights.</li>
-          <li><strong>Worked with the ETL engineer</strong> on BigQuery and Dataform development, assisting with the pipeline work that feeds downstream reporting.</li>
-          <li><strong>Supported QA on both layers:</strong> validated data and dashboard behavior against business requirements and investigated issues with the team.</li>
+          <li><strong>Built and maintained interactive Power BI reports:</strong> Using data modeling, DAX and Power Query to turn project data into business-facing insights.</li>
+          <li><strong>Worked with the ETL engineer:</strong> On BigQuery and Dataform development, assisting with the pipeline work that feeds downstream reporting.</li>
+          <li><strong>Supported QA on both layers:</strong> Validated data and dashboard behavior against business requirements and investigated issues with the team.</li>
         </ul>
         <div class="flow-wrap">
           <div class="flow-label">How the data moves (simplified)</div>
           <div class="flow">
-            <div class="flow-step"><b>Source data</b><small>project data</small></div>
+            <div class="flow-step"><b>Source data</b><small>Raw data</small></div>
             <div class="flow-arrow">→</div>
-            <div class="flow-step"><b>BigQuery + Dataform</b><small>ETL, built with the ETL engineer</small></div>
+            <div class="flow-step"><b>BigQuery + Dataform</b><small>ETL</small></div>
             <div class="flow-arrow">→</div>
             <div class="flow-step"><b>Data model</b><small>Power Query · DAX</small></div>
             <div class="flow-arrow">→</div>
@@ -949,38 +1022,6 @@
           <span class="tag">BigQuery</span>
           <span class="tag">Dataform</span>
           <span class="tag">GCP</span>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="proj">
-        <div class="proj-kicker">Project 02 · AI + MCP · BI reporting</div>
-        <div class="proj-title">AI-Powered BI Reporting Using a Context Engine &amp; MCP</div>
-        <p class="proj-need"><strong>The idea:</strong> reports need trusted data in the right shape. Here the data comes from a context engine, and AI with MCP tools loads it into Power BI and Tableau reports, so each report isn't wired up by hand.</p>
-        <ul class="project-bullets">
-          <li><strong>Context engine as the source:</strong> I take the data for the reports from the context engine and load it into the BI reports.</li>
-          <li><strong>AI and MCP do the loading:</strong> MCP-enabled workflows for Power BI, and XML-based configurations for Tableau, built with GitHub Copilot.</li>
-          <li><strong>Faster development:</strong> repeated dashboard development tasks are automated, which improves development efficiency and streamlines analytics workflows.</li>
-          <li><strong>Tested end to end:</strong> I check data accuracy, performance and alignment with business requirements for both Power BI and Tableau dashboards.</li>
-        </ul>
-        <div class="flow-wrap">
-          <div class="flow-label">How the data reaches the report (simplified)</div>
-          <div class="flow">
-            <div class="flow-step"><b>Context engine</b><small>source of the data</small></div>
-            <div class="flow-arrow">→</div>
-            <div class="flow-step"><b>AI + MCP tools</b><small>GitHub Copilot · MCP server</small></div>
-            <div class="flow-arrow">→</div>
-            <div class="flow-step"><b>BI reports</b><small>Power BI via MCP · Tableau via XML</small></div>
-            <div class="flow-arrow">→</div>
-            <div class="flow-step"><b>End-to-end QA</b><small>accuracy · performance · fit</small></div>
-          </div>
-        </div>
-        <div class="tag-list">
-          <span class="tag">MCP Server</span>
-          <span class="tag">GitHub Copilot</span>
-          <span class="tag">Context Engine</span>
-          <span class="tag">Power BI</span>
-          <span class="tag">Tableau</span>
         </div>
       </div>
     </div>
@@ -1000,26 +1041,54 @@
     </div>
   </div>
 
-  <div class="how-title">HOW I WORK</div>
-  <div class="how-grid">
-    <div class="how-card reveal">
-      <h4>Reporting and pipelines together</h4>
-      <p>I build the reports and also help on the BigQuery and Dataform work behind them, so I can follow a problem back through the data.</p>
-    </div>
-    <div class="how-card reveal" style="transition-delay:0.05s">
-      <h4>Testing is part of the build</h4>
-      <p>I check data accuracy, performance and fit with business requirements before a dashboard is handed over.</p>
-    </div>
-    <div class="how-card reveal" style="transition-delay:0.1s">
-      <h4>AI where it saves real time</h4>
-      <p>I use GitHub Copilot and MCP-enabled workflows to automate repetitive dashboard development tasks.</p>
+</section>
+
+<!-- BUILDS -->
+<section id="builds">
+  <div class="builds-header">
+    <div>
+      <div class="section-label">04 / Experiments</div>
+      <div class="section-title">POC's </div>
     </div>
   </div>
+
+  <article class="build-card reveal">
+    <div class="proj">
+      <div class="proj-kicker">Agentic AI · GCP proof of concept · In development</div>
+      <h3 class="proj-title">Context-aware BigQuery agents</h3>
+      <p class="proj-need"><strong>POC focus:</strong> route plain-language analytics requests to catalog-aware agents and return BigQuery results with SQL that can be reviewed.</p>
+      <ul class="project-bullets">
+        <li><strong>Routing and access:</strong> Vertex AI directs requests to read-only agents.</li>
+        <li><strong>Catalog context:</strong> Dataplex definitions help align business terms, metrics, and joins.</li>
+        <li><strong>Tools and monitoring:</strong> MCP on Cloud Run connects Gemini Enterprise, while automated checks flag schema and catalog mismatches.</li>
+      </ul>
+      <div class="flow-wrap">
+        <div class="flow-label">Request to answer (simplified)</div>
+        <div class="flow">
+          <div class="flow-step"><b>Gemini Enterprise</b><small>question via MCP</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><b>Vertex AI router</b><small>selects a permitted agent</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><b>BigQuery + Dataplex</b><small>catalog-aware query</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><b>Answer + SQL</b><small>result for review</small></div>
+        </div>
+      </div>
+      <div class="tag-list" aria-label="Technologies used">
+        <span class="tag">Vertex AI</span>
+        <span class="tag">BigQuery Data Agents</span>
+        <span class="tag">Dataplex</span>
+        <span class="tag">Gemini Enterprise</span>
+        <span class="tag">MCP</span>
+        <span class="tag">Cloud Run</span>
+      </div>
+    </div>
+  </article>
 </section>
 
 <!-- EDUCATION -->
 <section id="education">
-  <div class="section-label">04 / Education</div>
+  <div class="section-label">05 / Education</div>
   <div class="section-title">ACADEMIC <span>BACKGROUND</span></div>
   <div class="edu-cards">
     <div class="edu-card reveal">
@@ -1037,7 +1106,7 @@
 
 <!-- CERTIFICATES -->
 <section id="certificates">
-  <div class="section-label">05 / Achievements</div>
+  <div class="section-label">06 / Achievements</div>
   <div class="section-title">ACHIEVEMENTS &amp; <span>CERTIFICATIONS</span></div>
 
   <article class="achievement-highlight reveal">
@@ -1067,7 +1136,7 @@
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-label">06 / Contact</div>
+  <div class="section-label">07 / Contact</div>
   <div class="section-title">GET IN <span>TOUCH</span></div>
   <p class="contact-lead">Happy to talk about BI reporting, GCP data platforms, or AI-assisted dashboard development. Email is the fastest way to reach me.</p>
   <div class="contact-layout">
@@ -1097,7 +1166,7 @@
         <div class="contact-icon">📍</div>
         <div>
           <div class="contact-item-label">Location</div>
-          <div class="contact-item-val">Madurai, Tamil Nadu, India</div>
+          <div class="contact-item-val">Coimbatore, Tamil Nadu, India</div>
         </div>
       </div>
     </div>
@@ -1107,7 +1176,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-name">ADITHIYAA M</div>
-  <div class="footer-text">© <span id="year"></span> · Associate Software Engineer at Saama Technologies · Madurai, India</div>
+  <div class="footer-text">© <span id="year"></span> · Associate Software Engineer at Saama Technologies · Coimbatore, India</div>
 </footer>
 
 <script>
